@@ -406,7 +406,119 @@
           </div>
         </section>
 
-      <!-- [HASIL DI SINI] -->
+       <!-- HASIL -->
+      <section id="hasil" class="scroll-mt-20 border-b border-light-outline-variant">
+        <div class="max-w-6xl mx-auto px-4 md:px-8 py-14 md:py-16 flex flex-col gap-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div class="flex flex-col gap-2 max-w-2xl">
+              <span class="font-mono text-mono-md text-light-secondary uppercase tracking-wider" data-design-text-token="mono-md">Bagian 03 · Bab 4 (Data CSV n = 32)</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                Hasil &amp; Pembahasan
+              </h2>
+              <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                Rekapitulasi skor rata-rata 52 item skala CRJ (Likert 1–7) dari 32 responden (16 Pria, 16 Wanita; 24 Mahasiswa &amp; 8 Pekerja; 19 pernah berpacaran).
+              </p>
+            </div>
+
+            <!-- Legend -->
+            <div class="flex items-center gap-4 shrink-0 bg-light-surface-container-low border border-light-outline-variant rounded px-4 py-2">
+              <div class="flex items-center gap-2">
+                <span class="w-3 h-3 rounded-sm bg-light-primary inline-block"></span>
+                <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Pria (n=16)</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="w-3 h-3 rounded-sm bg-light-secondary inline-block"></span>
+                <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Wanita (n=16)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3 Summary KPI Cards -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <article data-component-id="card-filled" data-component-type="card" data-component-variant="filled" class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-5 flex flex-col gap-1.5">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Strategi Paling Dominan</span>
+              <div class="flex items-baseline justify-between gap-2">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Pemulihan Kasih Sayang</span>
+                <span class="font-mono text-mono-lg text-light-secondary tabular-nums" data-design-text-token="mono-lg">4.89</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Wanita <strong class="font-mono text-light-secondary tabular-nums">5.77</strong> vs Pria <strong class="font-mono text-light-primary tabular-nums">4.00</strong>
+              </p>
+            </article>
+
+            <article data-component-id="card-filled" data-component-type="card" data-component-variant="filled" class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-5 flex flex-col gap-1.5">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Selisih Terbesar Antar-Gender</span>
+              <div class="flex items-baseline justify-between gap-2">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Komunikasi Integratif</span>
+                <span class="font-mono text-mono-lg text-light-primary tabular-nums" data-design-text-token="mono-lg">+1.82</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Wanita <strong class="font-mono text-light-secondary tabular-nums">5.20</strong> vs Pria <strong class="font-mono text-light-primary tabular-nums">3.38</strong>
+              </p>
+            </article>
+
+            <article data-component-id="card-filled" data-component-type="card" data-component-variant="filled" class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-5 flex flex-col gap-1.5">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Dimensi Paling Rendah</span>
+              <div class="flex items-baseline justify-between gap-2">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Agresi Fisik</span>
+                <span class="font-mono text-mono-lg text-light-on-surface tabular-nums" data-design-text-token="mono-lg">1.43</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Pria <strong class="font-mono text-light-primary tabular-nums">1.25</strong> · Wanita <strong class="font-mono text-light-secondary tabular-nums">1.61</strong>
+              </p>
+            </article>
+          </div>
+
+          <!-- Interactive Tabs: Grafik vs Tabel -->
+          <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+            <div role="tablist" aria-label="Tampilan Hasil Riset" class="inline-flex items-center gap-1 p-1 rounded-lg bg-light-surface-container border border-light-outline-variant mb-6">
+              <button role="tab" id="tab-grafik" aria-selected="true" aria-controls="panel-grafik" tabindex="0" class="result-tab px-4 py-2 rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Grafik Perbandingan</span>
+              </button>
+              <button role="tab" id="tab-tabel" aria-selected="false" aria-controls="panel-tabel" tabindex="-1" class="result-tab px-4 py-2 rounded text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Tabel Skor CRJ</span>
+              </button>
+            </div>
+
+            <!-- Panel 1: Horizontal Paired Bar Chart -->
+            <div role="tabpanel" id="panel-grafik" aria-labelledby="tab-grafik" tabindex="0" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-5 md:p-6">
+              <div id="crj-bar-list" class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-5">
+                <!-- Populated cleanly via inline script from exact CSV averages -->
+              </div>
+            </div>
+
+            <!-- Panel 2: Full CRJ Table -->
+            <div role="tabpanel" id="panel-tabel" aria-labelledby="tab-tabel" tabindex="0" hidden>
+              <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto bg-light-surface-container-lowest border border-light-outline-variant rounded-lg">
+                <table class="w-full text-left border-collapse">
+                  <thead>
+                    <tr class="border-b border-light-outline-variant bg-light-surface-container-low">
+                      <th scope="col" class="py-3.5 px-4 font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider">
+                        <span data-design-text-token="label-sm">Dimensi CRJ (11 Subskala)</span>
+                      </th>
+                      <th scope="col" class="py-3.5 px-4 font-label text-label-sm text-light-primary uppercase tracking-wider text-right">
+                        <span data-design-text-token="label-sm">Pria (n=16)</span>
+                      </th>
+                      <th scope="col" class="py-3.5 px-4 font-label text-label-sm text-light-secondary uppercase tracking-wider text-right">
+                        <span data-design-text-token="label-sm">Wanita (n=16)</span>
+                      </th>
+                      <th scope="col" class="py-3.5 px-4 font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider text-right">
+                        <span data-design-text-token="label-sm">Total (n=32)</span>
+                      </th>
+                      <th scope="col" class="py-3.5 px-4 font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider text-right">
+                        <span data-design-text-token="label-sm">Selisih (W−P)</span>
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody id="crj-table-body" class="divide-y divide-light-outline-variant">
+                    <!-- Populated via inline script -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
       <!-- [KESIMPULAN DI SINI] -->
 
